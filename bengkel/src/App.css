@@ -1,0 +1,43 @@
+:root {
+  --bg: #f4f5f7; --card: #fff; --text: #1c1f26; --muted: #6b7280;
+  --primary: #e8590c; --border: #e2e5ea;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #14161a; --card: #1e2128; --text: #eceef2; --muted: #9aa1ad; --border: #2c313a; }
+}
+* { box-sizing: border-box; }
+body { background: var(--bg); color: var(--text); font-family: system-ui, sans-serif; }
+.app header { background: var(--primary); color: #fff; padding: 18px 24px; }
+.app header h1 { margin: 0; font-size: 1.3rem; }
+.app header p { margin: 2px 0 0; opacity: .9; font-size: .9rem; }
+main { max-width: 1000px; margin: 20px auto; padding: 0 16px; display: grid; gap: 20px; }
+h2 { margin: 0 0 12px; font-size: 1.05rem; }
+.panel { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 18px; }
+.form { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; }
+label { display: grid; gap: 4px; font-size: .82rem; color: var(--muted); }
+input, select, textarea {
+  padding: 9px; border: 1px solid var(--border); border-radius: 8px;
+  background: var(--bg); color: var(--text); font: inherit;
+}
+.penuh { grid-column: 1 / -1; }
+.baris { display: flex; gap: 8px; }
+button { padding: 9px 16px; border: 0; border-radius: 8px; cursor: pointer; font: inherit; background: var(--primary); color: #fff; }
+button.abu { background: var(--border); color: var(--text); }
+button.kecil { padding: 5px 10px; font-size: .8rem; }
+button.biru { background: #1c7ed6; }
+button.merah { background: #e03131; }
+.pesan { padding: 10px 14px; border-radius: 8px; font-size: .9rem; }
+.pesan.ok { background: #d3f9d8; color: #1b5e20; }
+.pesan.err { background: #ffe3e3; color: #a61e1e; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 14px; }
+.kartu { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 14px; }
+.kartu p { margin: 6px 0; }
+.kartu-atas { display: flex; justify-content: space-between; align-items: center; font-size: 1.05rem; }
+.pelanggan { color: var(--muted); font-size: .9rem; }
+.info, .catatan { font-size: .85rem; color: var(--muted); }
+.aksi { display: flex; gap: 6px; margin-top: 10px; flex-wrap: wrap; }
+.badge { padding: 2px 10px; border-radius: 99px; font-size: .75rem; color: #fff; }
+.badge.antri { background: #f08c00; }
+.badge.dikerjakan { background: #1c7ed6; }
+.badge.selesai { background: #2f9e44; }
+.kosong { color: var(--muted); text-align: center; padding: 20px; }
