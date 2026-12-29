@@ -14,7 +14,7 @@ function teks(nilai: unknown, maks: number): string {
 }
 
 function plat(nilai: unknown): string {
-  const p = teks(nilai, 15).toUpperCase().replace(/\s+/g, '');
+  const p = teks(nilai, 15).toUpperCase().replace(/[\s.\-\u2010-\u2015]/g, '');
   const cocok = p.match(/^([A-Z]{1,2})(\d{1,4})([A-Z]{0,3})$/);
   return cocok ? cocok.slice(1).filter(Boolean).join(' ') : '';
 }

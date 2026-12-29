@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import './App.css';
 import KartuServis from './components/KartuServis';
 
-const BASE = 'http://localhost:3000';
+const BASE = import.meta.env.VITE_API_URL || 'http://localhost:3000';
 const API = `${BASE}/servis`;
 
 const hariIni = () => new Date().toISOString().slice(0, 10);
@@ -92,7 +92,7 @@ export default function App() {
     try {
       setDaftar(await request(API));
     } catch {
-      tampilPesan('Gagal memuat data. Pastikan backend berjalan di port 3000.', false);
+      tampilPesan('Gagal memuat data. Pastikan backend sedang berjalan.', false);
     }
   }
 
